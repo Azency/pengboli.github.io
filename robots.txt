@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azency.github.io/pengboli.github.io/sitemap.xml

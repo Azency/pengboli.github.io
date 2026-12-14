@@ -29,10 +29,12 @@
     languageName.textContent = language === 'en' ? '中文' : 'English';
     toggle.setAttribute('aria-label', language === 'en' ? '切换为中文' : 'Switch to English');
     toggle.title = toggle.getAttribute('aria-label');
-    document.title = language === 'zh' ? '李鹏博 · 机器学习系统' : 'Pengbo Li · Machine Learning Systems';
+    document.title = language === 'zh'
+      ? '李鹏博（Li Pengbo, lipengbo）· 香港科技大学'
+      : 'Li Pengbo (lipengbo, 李鹏博) · HKUST';
     const description = language === 'zh'
-      ? '李鹏博，香港科技大学计算机系博士生。研究机器学习系统、大语言模型强化学习与高效训练基础设施。'
-      : 'Pengbo Li (李鹏博), Ph.D. student at HKUST. Research in machine learning systems, LLM reinforcement learning, and efficient training infrastructure.';
+      ? '李鹏博（Li Pengbo，lipengbo），香港科技大学计算机系博士生。研究机器学习系统、大语言模型强化学习与高效训练基础设施。'
+      : 'Li Pengbo (Pengbo Li, lipengbo, 李鹏博), Ph.D. student at HKUST. Research in machine learning systems, LLM reinforcement learning, and efficient training infrastructure.';
     document.querySelector('meta[name="description"]').content = description;
     document.querySelector('meta[property="og:title"]').content = document.title;
     document.querySelector('meta[property="og:description"]').content = description;
